@@ -10,7 +10,6 @@ from langchain.chains import RetrievalQA
 import shutil
 import os
 from pathlib import Path
-
 app = FastAPI()
 
 # CORS middleware
