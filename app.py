@@ -35,7 +35,6 @@ Path(UPLOAD_DIR).mkdir(exist_ok=True)
 embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 llm = Ollama(model="mistral", base_url="http://localhost:11434")
 
-
 def load_document(file_path: str):
     """Load document based on file type"""
     if file_path.endswith(".pdf"):
